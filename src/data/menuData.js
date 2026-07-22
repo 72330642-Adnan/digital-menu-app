@@ -278,7 +278,7 @@ const menuData = [
     category: "Desserts",
     price: "$4",
     description: "Freshly baked, warm and chewy cookies loaded with rich chocolate chips.",
-    image: "/images/chocolate-chip-Cookies.jpg"
+    image: "/images/Cookies.jpg"
   },
   {
     id: 35,
