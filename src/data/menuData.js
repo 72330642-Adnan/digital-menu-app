@@ -147,7 +147,7 @@ const menuData = [
   category: "Drinks",
   price: "$2",
   description: "100% natural, freshly squeezed orange juice served chilled over ice.",
-  image: "/images/fresh-orange-juice.jpg"
+  image: "/images/fresh-orange-juice.JPG"
 },
 {
   id: 19,
@@ -278,7 +278,7 @@ const menuData = [
     category: "Desserts",
     price: "$4",
     description: "Freshly baked, warm and chewy cookies loaded with rich chocolate chips.",
-    image: "/images/chocolate-chip-cookies.jpg"
+    image: "/images/chocolate-chip-Cookies.jpg"
   },
   {
     id: 35,
